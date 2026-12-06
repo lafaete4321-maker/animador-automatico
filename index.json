@@ -1,5 +1,12 @@
 [
  {
+  "id": "v20261206192447",
+  "titulo": "O Cometa Haley",
+  "estilo": "curio3d",
+  "criado": "2026-12-06T19:27:34",
+  "status": "previa"
+ },
+ {
   "id": "v20261206191825",
   "titulo": "O Retorno do Cometa Haley",
   "estilo": "curio",
